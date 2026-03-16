@@ -1,0 +1,28 @@
+# ── Source / raw media — large files, regenerable, stay on local SSD ──────────
+/videos/
+/images/
+/frames/
+/output/
+/posters/
+/downloads/
+/clips/
+
+# ── Node / Next.js ────────────────────────────────────────────────────────────
+website/node_modules/
+website/.next/
+website/.env*.local
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Claude local / machine-specific ──────────────────────────────────────────
+.claude/settings.local.json
+
+# ── Editors ───────────────────────────────────────────────────────────────────
+.vscode/
+*.swp
+
+# website/public/media/ is intentionally TRACKED
+# — hero-loop.mp4, hero-loop.webm, hero-poster.jpg are web-ready assets
+# needed for the site to run on any machine without re-running the pipeline

@@ -1,0 +1,54 @@
+NANO BANANA IMAGE GENERATION PROMPT
+Project: quantum360.org — Austin Real Estate Hero Background
+Variant: hero-background
+Output target: /images/austin_hero_bg.jpg
+Aspect ratio: 16:9 (landscape, ultra-wide)
+
+────────────────────────────────────────────────────────────────
+PROMPT
+────────────────────────────────────────────────────────────────
+
+Ultra-wide cinematic photograph of the Austin, Texas downtown skyline at golden hour
+transitioning into early evening. The view is from across Lady Bird Lake, showing the
+full downtown skyline reflected perfectly in the still water below. Iconic Austin towers
+including the Austonian and 360 Condominiums are visible in the mid-distance. The sky
+transitions from deep amber and burnt orange at the horizon through soft magenta and
+dusty violet to a deep indigo blue at the top of the frame.
+
+City lights are beginning to glow warm amber and white across the towers and bridges.
+Light traffic trails trace the I-35 flyover and Congress Avenue bridge in long-exposure
+streaks. The lake surface shows a near-perfect mirror reflection of the skyline and
+glowing sky, with a barely perceptible breeze creating fine horizontal ripples that
+soften the reflection without breaking it.
+
+Foreground shoreline shows dark silhouetted trees and landscaped riverside path framing
+the bottom edge. The composition is layered: dark shoreline foreground, wide reflective
+lake mid-ground, full illuminated skyline, dramatic gradient sky background.
+
+The LEFT THIRD of the frame is intentionally calmer and less dense — open sky above
+the lower west end of the skyline, clear water reflection below — providing visual
+breathing room for a headline overlay.
+
+Photorealistic. Shot on large format digital. Cinematic color grade with lifted shadows,
+warm midtones, and desaturated cool highlights. Premium architectural photography mood.
+High dynamic range. Ultra sharp throughout. No people in frame. No text. No logos.
+No watermarks.
+
+────────────────────────────────────────────────────────────────
+STYLE REFERENCE TAGS
+────────────────────────────────────────────────────────────────
+
+photorealistic, cinematic, architectural photography, real estate marketing,
+golden hour, blue hour transition, long exposure, skyline reflection,
+Lake Austin, premium, aspirational, warm cinematic grade, 16:9, hero background
+
+────────────────────────────────────────────────────────────────
+GENERATION NOTES
+────────────────────────────────────────────────────────────────
+
+- If generating multiple variants, shift sky color: one fully golden hour,
+  one further into blue hour with more city lights glowing.
+- Preferred output resolution: 3840x2160 (4K) or 1920x1080 minimum.
+- Once approved, this still will be used as the source image for Veo video
+  generation (slow camera push + water ripple animation).
+- Save approved still to /images/austin_hero_bg.jpg before starting video step.

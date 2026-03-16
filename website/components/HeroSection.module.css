@@ -1,0 +1,118 @@
+/* ─── Hero Section ──────────────────────────────────────────────────────────── */
+
+.hero {
+  position: relative;
+  /* svh = small viewport height: excludes mobile browser chrome */
+  height: 100svh;
+  min-height: 500px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ─── Video Layer ───────────────────────────────────────────────────────────── */
+
+.videoWrap {
+  position: absolute;
+  /*
+   * 18% taller than viewport (9% top + 9% bottom) to cover the full
+   * parallax travel range without ever showing a gap edge.
+   * Width stays flush — no horizontal expansion.
+   */
+  inset: -9% 0;
+  /*
+   * Parallax: translateY moves from -9% (start) to +9% (scrolled past).
+   * Video is NEVER scaled — it renders at native size so it stays sharp
+   * on Retina / HiDPI displays.
+   */
+  transform: translateY(calc((var(--sp, 0) - 0.5) * 18%));
+  will-change: transform;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ─── Gradient Overlay ──────────────────────────────────────────────────────── */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.1) 0%,
+    rgba(0, 0, 0, 0.35) 50%,
+    rgba(0, 0, 0, 0.72) 100%
+  );
+  pointer-events: none;
+}
+
+/* ─── Content ───────────────────────────────────────────────────────────────── */
+
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 clamp(1rem, 5vw, 3rem);
+  /*
+   * Content lifts 48px toward top as user scrolls through the section.
+   * Creates a subtle counter-parallax to the video zoom below.
+   */
+  transform: translateY(calc(var(--sp, 0) * -48px));
+  will-change: transform;
+}
+
+.headline {
+  font-size: clamp(2.4rem, 7vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+  /* Prevent reflow jitter on variable-width fonts */
+  text-wrap: balance;
+}
+
+.sub {
+  font-size: clamp(1rem, 2.4vw, 1.35rem);
+  font-weight: 400;
+  opacity: 0.82;
+  margin-bottom: 2.5rem;
+  text-wrap: balance;
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.85rem 2.4rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.cta:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.95);
+}
+
+/* ─── Reduced motion: disable parallax for accessibility ────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .videoWrap {
+    /* Reset to centered position — no parallax travel */
+    transform: translateY(-9%) !important;
+  }
+  .content {
+    transform: none !important;
+  }
+}
